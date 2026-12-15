@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="360" viewBox="0 0 860 360">
+  <style>
+    .bg { fill: #0d1117; }
+    .bar { fill: #161b22; }
+    .t { font-family: 'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',monospace; font-size: 15px; }
+    .p { fill: #3fb950; }
+    .c { fill: #e6edf3; }
+    .d { fill: #8b949e; }
+    .k { fill: #58a6ff; }
+    .y { fill: #d29922; }
+    .m { fill: #bc8cff; }
+    .line { opacity: 0; animation: show 0.01s forwards; }
+    .type { clip-path: inset(0 100% 0 0); animation: type 0.9s steps(30, end) forwards; }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes type { to { clip-path: inset(0 0 0 0); } }
+    .cursor { animation: blink 1s steps(1) infinite; fill: #3fb950; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <rect class="bg" width="860" height="360" rx="12"/>
+  <rect class="bar" width="860" height="36" rx="12"/>
+  <rect class="bar" y="24" width="860" height="12"/>
+  <circle cx="22" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="18" r="6" fill="#27c93f"/>
+  <text x="430" y="23" text-anchor="middle" class="t d" font-size="13">krisxh@github: ~</text>
+
+  <!-- 1: whoami -->
+  <g class="line" style="animation-delay:0.3s">
+    <text x="24" y="72" class="t"><tspan class="p">➜ </tspan><tspan class="k">~ </tspan></text>
+    <text x="64" y="72" class="t c type" style="animation-delay:0.3s">whoami</text>
+  </g>
+  <g class="line" style="animation-delay:1.3s">
+    <text x="24" y="96" class="t c">krisxh — AI Engineer</text>
+  </g>
+
+  <!-- 2: cat focus -->
+  <g class="line" style="animation-delay:1.9s">
+    <text x="24" y="132" class="t"><tspan class="p">➜ </tspan><tspan class="k">~ </tspan></text>
+    <text x="64" y="132" class="t c type" style="animation-delay:1.9s">cat focus.txt</text>
+  </g>
+  <g class="line" style="animation-delay:2.9s">
+    <text x="24" y="156" class="t"><tspan class="y">▸ </tspan><tspan class="c">LLM apps &amp; RAG pipelines</tspan></text>
+  </g>
+  <g class="line" style="animation-delay:3.2s">
+    <text x="24" y="180" class="t"><tspan class="y">▸ </tspan><tspan class="c">Data engineering → analytics → AI, end to end</tspan></text>
+  </g>
+  <g class="line" style="animation-delay:3.5s">
+    <text x="24" y="204" class="t"><tspan class="y">▸ </tspan><tspan class="c">Turning messy business data into decisions</tspan></text>
+  </g>
+
+  <!-- 3: stack -->
+  <g class="line" style="animation-delay:4.1s">
+    <text x="24" y="240" class="t"><tspan class="p">➜ </tspan><tspan class="k">~ </tspan></text>
+    <text x="64" y="240" class="t c type" style="animation-delay:4.1s">ls ./stack</text>
+  </g>
+  <g class="line" style="animation-delay:5.1s">
+    <text x="24" y="264" class="t m">python  sql  postgresql  ollama  llms  power-bi  jupyter  javascript</text>
+  </g>
+
+  <!-- 4: status -->
+  <g class="line" style="animation-delay:5.7s">
+    <text x="24" y="300" class="t"><tspan class="p">➜ </tspan><tspan class="k">~ </tspan></text>
+    <text x="64" y="300" class="t c type" style="animation-delay:5.7s">./status --hire</text>
+  </g>
+  <g class="line" style="animation-delay:6.7s">
+    <text x="24" y="324" class="t"><tspan class="p">● </tspan><tspan class="c">open to freelance projects &amp; full-time roles</tspan></text>
+    <rect class="cursor" x="440" y="311" width="9" height="17"/>
+  </g>
+</svg>
